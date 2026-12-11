@@ -3,6 +3,7 @@ import subprocess
 import sys
 import threading
 import time
+import os
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -16,7 +17,7 @@ REFRESH_INTERVALS_MS = {
 	"TRAM": 10 * 1000,
 	"Rodalies": 30 * 1000, #Podrien ser 10 segons però s'ha posat 30s perquè es consulta info del trip_updates)
 }
-API_PORT = 5501
+API_PORT = int(os.environ.get("PORT", "5501"))
 
 SOURCES = {
 	"TMB": {
@@ -184,6 +185,6 @@ if __name__ == "__main__":
 		).start()
 
 	handler = partial(RequestHandler, directory=str(WEB_ROOT))
-	server = ThreadingHTTPServer(("127.0.0.1", API_PORT), handler)
-	print(f"API en http://127.0.0.1:{API_PORT}", flush=True)
+server = ThreadingHTTPServer(("0.0.0.0", API_PORT), handler)
+print(f"API escuchando en el puerto {API_PORT}", flush=True)
 	server.serve_forever()
