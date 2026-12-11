@@ -1,0 +1,953 @@
+[
+  {
+    "vehicle_id": "1",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "1",
+    "route_short_name": "T1",
+    "route_color": "#008076",
+    "trip_id": "2546_0407",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.37519073486328,
+      "lon": 2.0864288806915283
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1114,
+    "next_stop_name": "Pont d'Esplugues",
+    "arrival_time": 2,
+    "delay_minutes": 3,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:56+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "2",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "1",
+    "route_short_name": "T1",
+    "route_color": "#008076",
+    "trip_id": "2546_0375",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.37693405151367,
+      "lon": 2.1111109256744385
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1110,
+    "next_stop_name": "Avinguda de Xile",
+    "arrival_time": 1,
+    "delay_minutes": 6,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "4",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "2",
+    "route_short_name": "T2",
+    "route_color": "#008076",
+    "trip_id": "2546_0507",
+    "destinacio": "Llevant-L.Planes",
+    "posicio": {
+      "lat": 41.38330841064453,
+      "lon": 2.1148874759674072
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1010,
+    "next_stop_name": "Avinguda de Xile",
+    "arrival_time": 1,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "5",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "2",
+    "route_short_name": "T2",
+    "route_color": "#008076",
+    "trip_id": "2546_0343",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.36748123168945,
+      "lon": 2.062141180038452
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1122,
+    "next_stop_name": "Bon Viatge",
+    "arrival_time": 2,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "7",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "2",
+    "route_short_name": "T2",
+    "route_color": "#008076",
+    "trip_id": "2546_0396",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.37602615356445,
+      "lon": 2.1065127849578857
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1111,
+    "next_stop_name": "Ernest Lluch",
+    "arrival_time": 1,
+    "delay_minutes": 4,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "8",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "1",
+    "route_short_name": "T1",
+    "route_color": "#008076",
+    "trip_id": "2546_0453",
+    "destinacio": "Bon Viatge",
+    "posicio": {
+      "lat": 41.39181137084961,
+      "lon": 2.141615152359009
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1002,
+    "next_stop_name": "L'Illa",
+    "arrival_time": 1,
+    "delay_minutes": 3,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:56+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "9",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "3",
+    "route_short_name": "T3",
+    "route_color": "#008076",
+    "trip_id": "2546_0483",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.38554763793945,
+      "lon": 2.1170692443847656
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1108,
+    "next_stop_name": "Palau Reial",
+    "arrival_time": 0,
+    "delay_minutes": 4,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:56+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "10",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "2",
+    "route_short_name": "T2",
+    "route_color": "#008076",
+    "trip_id": "2546_0528",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.369590759277344,
+      "lon": 2.0809319019317627
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1115,
+    "next_stop_name": "La Sardana",
+    "arrival_time": 1,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:56+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "11",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "2",
+    "route_short_name": "T2",
+    "route_color": "#008076",
+    "trip_id": "2546_0441",
+    "destinacio": "Llevant-L.Planes",
+    "posicio": {
+      "lat": 41.367549896240234,
+      "lon": 2.062361240386963
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1025,
+    "next_stop_name": "La Fontsanta",
+    "arrival_time": 0,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:56+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "12",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "3",
+    "route_short_name": "T3",
+    "route_color": "#008076",
+    "trip_id": "2546_0517",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.37656021118164,
+      "lon": 2.0989017486572266
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1112,
+    "next_stop_name": "Can Rigal",
+    "arrival_time": 2,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "13",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "3",
+    "route_short_name": "T3",
+    "route_color": "#008076",
+    "trip_id": "2546_0386",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.37674331665039,
+      "lon": 2.077212333679199
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1128,
+    "next_stop_name": "Hospital SJD|TV3",
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "14",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "2",
+    "route_short_name": "T2",
+    "route_color": "#008076",
+    "trip_id": "2546_0323",
+    "destinacio": "Llevant-L.Planes",
+    "posicio": {
+      "lat": 41.367340087890625,
+      "lon": 2.078669548034668
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1017,
+    "next_stop_name": "El Pedró",
+    "arrival_time": 0,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "15",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "3",
+    "route_short_name": "T3",
+    "route_color": "#008076",
+    "trip_id": "2546_0430",
+    "destinacio": "Sant Feliu|C.C.",
+    "posicio": {
+      "lat": 41.379817962646484,
+      "lon": 2.0620462894439697
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1031,
+    "next_stop_name": "Torreblanca",
+    "arrival_time": 0,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:50+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "16",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "1",
+    "route_short_name": "T1",
+    "route_color": "#008076",
+    "trip_id": "2546_0472",
+    "destinacio": "Bon Viatge",
+    "posicio": {
+      "lat": 41.37611389160156,
+      "lon": 2.105717658996582
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1013,
+    "next_stop_name": "Ca n'Oliveres",
+    "arrival_time": 1,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "17",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "2",
+    "route_short_name": "T2",
+    "route_color": "#008076",
+    "trip_id": "2546_0463",
+    "destinacio": "Llevant-L.Planes",
+    "posicio": {
+      "lat": 41.39219284057617,
+      "lon": 2.1433167457580566
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1002,
+    "next_stop_name": "L'Illa",
+    "arrival_time": 3,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "18",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "1",
+    "route_short_name": "T1",
+    "route_color": "#008076",
+    "trip_id": "2546_0495",
+    "destinacio": "Bon Viatge",
+    "posicio": {
+      "lat": 41.36241149902344,
+      "lon": 2.073829174041748
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1018,
+    "next_stop_name": "Ignasi Iglésias",
+    "arrival_time": 0,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:56+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "19",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "3",
+    "route_short_name": "T3",
+    "route_color": "#008076",
+    "trip_id": "2546_0365",
+    "destinacio": "Sant Feliu|C.C.",
+    "posicio": {
+      "lat": 41.38698959350586,
+      "lon": 2.1226325035095215
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1008,
+    "next_stop_name": "Palau Reial",
+    "arrival_time": 1,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:50+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "20",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "2",
+    "route_short_name": "T2",
+    "route_color": "#008076",
+    "trip_id": "2546_0332",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.39093780517578,
+      "lon": 2.138300657272339
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1001,
+    "next_stop_name": "Francesc Macià",
+    "arrival_time": 0,
+    "delay_minutes": 2,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:56+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "21",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "3",
+    "route_short_name": "T3",
+    "route_color": "#008076",
+    "trip_id": "2546_0419",
+    "destinacio": "Sant Feliu|C.C.",
+    "posicio": {
+      "lat": 41.376991271972656,
+      "lon": 2.093247175216675
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1014,
+    "next_stop_name": "Pont d'Esplugues",
+    "arrival_time": 1,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:54+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "23",
+    "operador": "TRAM",
+    "network_id": 1,
+    "route_id": "1",
+    "route_short_name": "T1",
+    "route_color": "#008076",
+    "trip_id": "2546_0355",
+    "destinacio": "Francesc Macià",
+    "posicio": {
+      "lat": 41.36021423339844,
+      "lon": 2.0623619556427
+    },
+    "source": "vehicle position",
+    "next_stop_id": 1120,
+    "next_stop_name": "Les Aigües",
+    "arrival_time": 1,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:48+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T1, T2 y T3 Refuerzo domingos\n\nHasta el 10 de enero, por la apertura de comercios, se refuerza el servicio de las líneas T1, T2 y T3 de los domingos.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T1, T2 and T3 Sundays service reinforcement\n\nUntil January 10, due to store openings, service on lines T1, T2 and T3 will be reinforced on Sundays. \n\nCheck the timetables at tram.cat or on the TRAM Barcelona App."
+    },
+    "descripcio": "T1, T2 i T3 Reforç diumenges\n\nFins el 10 de gener, per l’obertura de comerços, es reforça el servei de les línies T1, T2 i T3 dels diumenges.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "1",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "5",
+    "route_short_name": "T5",
+    "route_color": "#008076",
+    "trip_id": "1988_0484",
+    "destinacio": "Can Jaumandreu",
+    "posicio": {
+      "lat": 41.4276237487793,
+      "lon": 2.2247366905212402
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2114,
+    "next_stop_name": "Sant Joan Baptista",
+    "arrival_time": 0,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:18+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic.",
+      "es": "T5 y T6 – Obras de desdoblamiento\n\nDel 1 de octubre hasta la primavera de 2027, las líneas T5 y T6 de TRAM se verán afectadas por las obras de desdoblamiento de vía del tranvía y de urbanización de la Gran Vía, impulsadas por la Autoritat del Transport Metropolità (ATM) y el Ayuntamiento de Barcelona.\n\nDurante este período se producirá la siguiente afectación: T5 y T6 sin servicio entre Glòries y Can Jaumandreu.\n\nServicio alternativo de bus H12 y N2 de la red de transporte público.",
+      "en": "T5 and T6 – Track Doubling Works\n\nFrom 1 October until spring 2027, TRAM lines T5 and T6 will be affected by the tram track doubling works and the urban redevelopment of Gran Vía, promoted by the Autoritat del Transport Metropolità (ATM) and Barcelona City Council.\n\nDuring this period, the following disruptions will apply: T5 and T6 no service between Glòries and Can Jaumandreu.\n\nAlternative service: H12 and N2 BUS lines."
+    },
+    "descripcio": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic."
+  },
+  {
+    "vehicle_id": "2",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "4",
+    "route_short_name": "T4",
+    "route_color": "#008076",
+    "trip_id": "1988_0062",
+    "destinacio": "Estació St.Adrià",
+    "posicio": {
+      "lat": 41.403533935546875,
+      "lon": 2.1886000633239746
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2003,
+    "next_stop_name": "Ca l'Aranyó",
+    "arrival_time": 1,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:04+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T4 Refuerzo fin de semana\n\nHasta el 10 de enero, por la apertura de comercios, los sábados y domingos se reforzará el servicio de la línea T4 durante las horas de mayor demanda.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T4 Weekend service reinforcemen\n\nUntil 10 January, due to increased shopping activity, the T4 service will be reinforced on Saturdays and Sundays during peak demand hours.\n\nCheck timetables at tram.cat or on the TRAM Barcelona app."
+    },
+    "descripcio": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "3",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "4",
+    "route_short_name": "T4",
+    "route_color": "#008076",
+    "trip_id": "1988_0099",
+    "destinacio": "Verdaguer",
+    "posicio": {
+      "lat": 41.400062561035156,
+      "lon": 2.173666477203369
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2034,
+    "next_stop_name": "Verdaguer",
+    "arrival_time": 2,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:02+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T4 Refuerzo fin de semana\n\nHasta el 10 de enero, por la apertura de comercios, los sábados y domingos se reforzará el servicio de la línea T4 durante las horas de mayor demanda.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T4 Weekend service reinforcemen\n\nUntil 10 January, due to increased shopping activity, the T4 service will be reinforced on Saturdays and Sundays during peak demand hours.\n\nCheck timetables at tram.cat or on the TRAM Barcelona app."
+    },
+    "descripcio": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "4",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "6",
+    "route_short_name": "T6",
+    "route_color": "#008076",
+    "trip_id": "1988_0670",
+    "destinacio": "Can Jaumandreu",
+    "posicio": {
+      "lat": 41.419490814208984,
+      "lon": 2.210728645324707
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2126,
+    "next_stop_name": "Besòs",
+    "arrival_time": 1,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:04+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic.",
+      "es": "T5 y T6 – Obras de desdoblamiento\n\nDel 1 de octubre hasta la primavera de 2027, las líneas T5 y T6 de TRAM se verán afectadas por las obras de desdoblamiento de vía del tranvía y de urbanización de la Gran Vía, impulsadas por la Autoritat del Transport Metropolità (ATM) y el Ayuntamiento de Barcelona.\n\nDurante este período se producirá la siguiente afectación: T5 y T6 sin servicio entre Glòries y Can Jaumandreu.\n\nServicio alternativo de bus H12 y N2 de la red de transporte público.",
+      "en": "T5 and T6 – Track Doubling Works\n\nFrom 1 October until spring 2027, TRAM lines T5 and T6 will be affected by the tram track doubling works and the urban redevelopment of Gran Vía, promoted by the Autoritat del Transport Metropolità (ATM) and Barcelona City Council.\n\nDuring this period, the following disruptions will apply: T5 and T6 no service between Glòries and Can Jaumandreu.\n\nAlternative service: H12 and N2 BUS lines."
+    },
+    "descripcio": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic."
+  },
+  {
+    "vehicle_id": "5",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "5",
+    "route_short_name": "T5",
+    "route_color": "#008076",
+    "trip_id": "1988_0632",
+    "destinacio": "Can Jaumandreu",
+    "posicio": {
+      "lat": 41.43999481201172,
+      "lon": 2.233306884765625
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2117,
+    "next_stop_name": "Sant Roc",
+    "arrival_time": 5,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:00+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic.",
+      "es": "T5 y T6 – Obras de desdoblamiento\n\nDel 1 de octubre hasta la primavera de 2027, las líneas T5 y T6 de TRAM se verán afectadas por las obras de desdoblamiento de vía del tranvía y de urbanización de la Gran Vía, impulsadas por la Autoritat del Transport Metropolità (ATM) y el Ayuntamiento de Barcelona.\n\nDurante este período se producirá la siguiente afectación: T5 y T6 sin servicio entre Glòries y Can Jaumandreu.\n\nServicio alternativo de bus H12 y N2 de la red de transporte público.",
+      "en": "T5 and T6 – Track Doubling Works\n\nFrom 1 October until spring 2027, TRAM lines T5 and T6 will be affected by the tram track doubling works and the urban redevelopment of Gran Vía, promoted by the Autoritat del Transport Metropolità (ATM) and Barcelona City Council.\n\nDuring this period, the following disruptions will apply: T5 and T6 no service between Glòries and Can Jaumandreu.\n\nAlternative service: H12 and N2 BUS lines."
+    },
+    "descripcio": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic."
+  },
+  {
+    "vehicle_id": "6",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "5",
+    "route_short_name": "T5",
+    "route_color": "#008076",
+    "trip_id": "1988_0441",
+    "destinacio": "Gorg",
+    "posicio": {
+      "lat": 41.40825271606445,
+      "lon": 2.1937527656555176
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2024,
+    "next_stop_name": "Espronceda",
+    "arrival_time": 3,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:04+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic.",
+      "es": "T5 y T6 – Obras de desdoblamiento\n\nDel 1 de octubre hasta la primavera de 2027, las líneas T5 y T6 de TRAM se verán afectadas por las obras de desdoblamiento de vía del tranvía y de urbanización de la Gran Vía, impulsadas por la Autoritat del Transport Metropolità (ATM) y el Ayuntamiento de Barcelona.\n\nDurante este período se producirá la siguiente afectación: T5 y T6 sin servicio entre Glòries y Can Jaumandreu.\n\nServicio alternativo de bus H12 y N2 de la red de transporte público.",
+      "en": "T5 and T6 – Track Doubling Works\n\nFrom 1 October until spring 2027, TRAM lines T5 and T6 will be affected by the tram track doubling works and the urban redevelopment of Gran Vía, promoted by the Autoritat del Transport Metropolità (ATM) and Barcelona City Council.\n\nDuring this period, the following disruptions will apply: T5 and T6 no service between Glòries and Can Jaumandreu.\n\nAlternative service: H12 and N2 BUS lines."
+    },
+    "descripcio": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic."
+  },
+  {
+    "vehicle_id": "10",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "5",
+    "route_short_name": "T5",
+    "route_color": "#008076",
+    "trip_id": "1988_0770",
+    "destinacio": "Glòries",
+    "posicio": {
+      "lat": 41.387725830078125,
+      "lon": 2.1917920112609863
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2021,
+    "next_stop_name": "Wellington|UPF",
+    "arrival_time": 4,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:02+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic.",
+      "es": "T5 y T6 – Obras de desdoblamiento\n\nDel 1 de octubre hasta la primavera de 2027, las líneas T5 y T6 de TRAM se verán afectadas por las obras de desdoblamiento de vía del tranvía y de urbanización de la Gran Vía, impulsadas por la Autoritat del Transport Metropolità (ATM) y el Ayuntamiento de Barcelona.\n\nDurante este período se producirá la siguiente afectación: T5 y T6 sin servicio entre Glòries y Can Jaumandreu.\n\nServicio alternativo de bus H12 y N2 de la red de transporte público.",
+      "en": "T5 and T6 – Track Doubling Works\n\nFrom 1 October until spring 2027, TRAM lines T5 and T6 will be affected by the tram track doubling works and the urban redevelopment of Gran Vía, promoted by the Autoritat del Transport Metropolità (ATM) and Barcelona City Council.\n\nDuring this period, the following disruptions will apply: T5 and T6 no service between Glòries and Can Jaumandreu.\n\nAlternative service: H12 and N2 BUS lines."
+    },
+    "descripcio": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic."
+  },
+  {
+    "vehicle_id": "11",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "4",
+    "route_short_name": "T4",
+    "route_color": "#008076",
+    "trip_id": "1988_0025",
+    "destinacio": "Verdaguer",
+    "posicio": {
+      "lat": 41.424102783203125,
+      "lon": 2.2307114601135254
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2129,
+    "next_stop_name": "Port Fòrum",
+    "arrival_time": 7,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:00+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T4 Refuerzo fin de semana\n\nHasta el 10 de enero, por la apertura de comercios, los sábados y domingos se reforzará el servicio de la línea T4 durante las horas de mayor demanda.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T4 Weekend service reinforcemen\n\nUntil 10 January, due to increased shopping activity, the T4 service will be reinforced on Saturdays and Sundays during peak demand hours.\n\nCheck timetables at tram.cat or on the TRAM Barcelona app."
+    },
+    "descripcio": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "13",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "4",
+    "route_short_name": "T4",
+    "route_color": "#008076",
+    "trip_id": "1988_0176",
+    "destinacio": "Estació St.Adrià",
+    "posicio": {
+      "lat": 41.4091682434082,
+      "lon": 2.210679531097412
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2008,
+    "next_stop_name": "El Maresme",
+    "arrival_time": 1,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:00+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T4 Refuerzo fin de semana\n\nHasta el 10 de enero, por la apertura de comercios, los sábados y domingos se reforzará el servicio de la línea T4 durante las horas de mayor demanda.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T4 Weekend service reinforcemen\n\nUntil 10 January, due to increased shopping activity, the T4 service will be reinforced on Saturdays and Sundays during peak demand hours.\n\nCheck timetables at tram.cat or on the TRAM Barcelona app."
+    },
+    "descripcio": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "14",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "5",
+    "route_short_name": "T5",
+    "route_color": "#008076",
+    "trip_id": "1988_0284",
+    "destinacio": "Gorg",
+    "posicio": {
+      "lat": 41.41961669921875,
+      "lon": 2.2107372283935547
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2027,
+    "next_stop_name": "Alfons el Magnànim",
+    "arrival_time": 1,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:00+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic.",
+      "es": "T5 y T6 – Obras de desdoblamiento\n\nDel 1 de octubre hasta la primavera de 2027, las líneas T5 y T6 de TRAM se verán afectadas por las obras de desdoblamiento de vía del tranvía y de urbanización de la Gran Vía, impulsadas por la Autoritat del Transport Metropolità (ATM) y el Ayuntamiento de Barcelona.\n\nDurante este período se producirá la siguiente afectación: T5 y T6 sin servicio entre Glòries y Can Jaumandreu.\n\nServicio alternativo de bus H12 y N2 de la red de transporte público.",
+      "en": "T5 and T6 – Track Doubling Works\n\nFrom 1 October until spring 2027, TRAM lines T5 and T6 will be affected by the tram track doubling works and the urban redevelopment of Gran Vía, promoted by the Autoritat del Transport Metropolità (ATM) and Barcelona City Council.\n\nDuring this period, the following disruptions will apply: T5 and T6 no service between Glòries and Can Jaumandreu.\n\nAlternative service: H12 and N2 BUS lines."
+    },
+    "descripcio": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic."
+  },
+  {
+    "vehicle_id": "16",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "4",
+    "route_short_name": "T4",
+    "route_color": "#008076",
+    "trip_id": "1988_0133",
+    "destinacio": "Verdaguer",
+    "posicio": {
+      "lat": 41.41502380371094,
+      "lon": 2.2226853370666504
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2109,
+    "next_stop_name": "Fòrum",
+    "arrival_time": 1,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:04+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T4 Refuerzo fin de semana\n\nHasta el 10 de enero, por la apertura de comercios, los sábados y domingos se reforzará el servicio de la línea T4 durante las horas de mayor demanda.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T4 Weekend service reinforcemen\n\nUntil 10 January, due to increased shopping activity, the T4 service will be reinforced on Saturdays and Sundays during peak demand hours.\n\nCheck timetables at tram.cat or on the TRAM Barcelona app."
+    },
+    "descripcio": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "18",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "5",
+    "route_short_name": "T5",
+    "route_color": "#008076",
+    "trip_id": "1988_0361",
+    "destinacio": "Glòries",
+    "posicio": {
+      "lat": 41.40074157714844,
+      "lon": 2.1869096755981445
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2003,
+    "next_stop_name": "Glòries",
+    "arrival_time": 1,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:46:58+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic.",
+      "es": "T5 y T6 – Obras de desdoblamiento\n\nDel 1 de octubre hasta la primavera de 2027, las líneas T5 y T6 de TRAM se verán afectadas por las obras de desdoblamiento de vía del tranvía y de urbanización de la Gran Vía, impulsadas por la Autoritat del Transport Metropolità (ATM) y el Ayuntamiento de Barcelona.\n\nDurante este período se producirá la siguiente afectación: T5 y T6 sin servicio entre Glòries y Can Jaumandreu.\n\nServicio alternativo de bus H12 y N2 de la red de transporte público.",
+      "en": "T5 and T6 – Track Doubling Works\n\nFrom 1 October until spring 2027, TRAM lines T5 and T6 will be affected by the tram track doubling works and the urban redevelopment of Gran Vía, promoted by the Autoritat del Transport Metropolità (ATM) and Barcelona City Council.\n\nDuring this period, the following disruptions will apply: T5 and T6 no service between Glòries and Can Jaumandreu.\n\nAlternative service: H12 and N2 BUS lines."
+    },
+    "descripcio": "T5 i T6 – Obres desdoblament\n\nDe l’1 d’octubre fins a la primavera de 2027, les línies T5 i T6 de TRAM es veuran afectades per les obres de desdoblament de via del tramvia i d’urbanització de la Gran Via, impulsades per l’Autoritat del Transport Metropolità (ATM) i l’Ajuntament de Barcelona. \n\nDurant aquest període hi haurà l’afectació següent: T5 i T6 sense servei entre Glòries i Can Jaumandreu.\n\nServei alternatiu de BUS H12 i N2 de la xarxa de transport públic."
+  },
+  {
+    "vehicle_id": "20",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "4",
+    "route_short_name": "T4",
+    "route_color": "#008076",
+    "trip_id": "1988_0263",
+    "destinacio": "Verdaguer",
+    "posicio": {
+      "lat": 41.40785217285156,
+      "lon": 2.204735517501831
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2105,
+    "next_stop_name": "Pere IV",
+    "arrival_time": 1,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:46:58+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T4 Refuerzo fin de semana\n\nHasta el 10 de enero, por la apertura de comercios, los sábados y domingos se reforzará el servicio de la línea T4 durante las horas de mayor demanda.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T4 Weekend service reinforcemen\n\nUntil 10 January, due to increased shopping activity, the T4 service will be reinforced on Saturdays and Sundays during peak demand hours.\n\nCheck timetables at tram.cat or on the TRAM Barcelona app."
+    },
+    "descripcio": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  },
+  {
+    "vehicle_id": "21",
+    "operador": "TRAM",
+    "network_id": 2,
+    "route_id": "4",
+    "route_short_name": "T4",
+    "route_color": "#008076",
+    "trip_id": "1988_0220",
+    "destinacio": "Estació St.Adrià",
+    "posicio": {
+      "lat": 41.39854049682617,
+      "lon": 2.167719602584839
+    },
+    "source": "vehicle position",
+    "next_stop_id": 2033,
+    "next_stop_name": "Sicilia",
+    "arrival_time": 2,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:00+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "ca": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona.",
+      "es": "T4 Refuerzo fin de semana\n\nHasta el 10 de enero, por la apertura de comercios, los sábados y domingos se reforzará el servicio de la línea T4 durante las horas de mayor demanda.\n\nConsulta los horarios de paso en tram.cat o en la App TRAM Barcelona.",
+      "en": "T4 Weekend service reinforcemen\n\nUntil 10 January, due to increased shopping activity, the T4 service will be reinforced on Saturdays and Sundays during peak demand hours.\n\nCheck timetables at tram.cat or on the TRAM Barcelona app."
+    },
+    "descripcio": "T4 Reforç caps de setmana\n\nFins el 10 de gener, per l’obertura de comerços, els dissabtes i diumenges es reforçarà el servei de la línia T4 durant les hores de més demanda.\n\nConsulteu els horaris de pas a tram.cat o a l'App TRAM Barcelona."
+  }
+]

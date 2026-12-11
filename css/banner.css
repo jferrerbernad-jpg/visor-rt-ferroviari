@@ -1,0 +1,81 @@
+.map-banner {
+  position: absolute;
+  z-index: 5;
+  right: 8px;
+  bottom: 42px;
+  width: max-content;
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+.banner-inner {
+  display: flex;
+  flex-direction: column;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.18);
+}
+.banner-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 37px;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #243247;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.banner-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.banner-btn svg circle { fill: currentColor; stroke: none; }
+.banner-btn:hover, .banner-btn[aria-expanded="true"] {
+  background: #e8f3f1;
+  color: #00776f;
+}
+.banner-panel {
+  position: absolute;
+  right: calc(100% + 8px);
+  bottom: 0;
+  display: none;
+  max-height: min(50vh, 360px);
+  overflow-y: auto;
+  min-width: 190px;
+  padding: 10px 12px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.18);
+}
+.banner-panel.open { display: block; }
+.banner-radio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 0;
+  color: #46556b;
+  font-size: 12px;
+  cursor: pointer;
+}
+.banner-radio input { margin: 0; accent-color: #00776f; }
+.legend-items { display: flex; flex-direction: column; gap: 10px; }
+.legend-group { display: flex; flex-direction: column; gap: 5px; }
+.legend-group-title { color: #000000; font-size: 8.5px; font-weight: 800 !important; }
+.legend-row { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #46556b; }
+.legend-dot { width: 11px; height: 11px; flex: 0 0 11px; border: 1px solid rgba(0, 0, 0, 0.15); border-radius: 50%; }
+.legend-row-empty { color: #6b7a99; }
+
+@media (max-width: 640px) {
+  .map-banner { right: 10px; bottom: 42px; }
+  .banner-btn { width: 35px; height: 37px; }
+  .banner-panel { min-width: 175px; }
+}

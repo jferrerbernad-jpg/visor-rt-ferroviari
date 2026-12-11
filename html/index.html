@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visor RT · Vehicles</title>
+  <link href="https://unpkg.com/maplibre-gl@5.18.0/dist/maplibre-gl.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/index.css?v=20261211-description-popup">
+  <link rel="stylesheet" href="../css/banner.css">
+  <link rel="stylesheet" href="../css/geocoder.css">
+  <script src="https://unpkg.com/maplibre-gl@5.18.0/dist/maplibre-gl.js"></script>
+  <script src="../js/idioma.js?v=20261211-service-status-safe"></script>
+  <script src="../js/geocoder.js"></script>
+  <script src="../js/filtres-vehicles.js?v=20261211-service-status-safe" defer></script>
+  <script src="../js/banner.js?v=20261210-grouped-legend" defer></script>
+  <script src="../js/mapa.js?v=20261211-service-status-safe" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <!-- Logos esquerra -->
+      <div class="header-logos">
+        <img src="../icons/atm_blanc.png" alt="ATM" />
+        <img src="../icons/cgim_logo.png" alt="CGIM" />
+        <img src="../icons/tmobilitat-icon.png" alt="T-Mobilitat" />
+      </div>
+
+      <div class="header-title">
+        <h1 data-i18n="headerTitle">Visor vehicles en temps real</h1>
+        <p data-i18n="headerSubtitle">Oferta de Transport Públic de Catalunya</p>
+      </div>
+      <div class="header-status">
+        <div class="header-status-main">
+          <span id="header-last-update">
+            <span class="label" data-i18n="lastUpdateLabel">Última actualització</span>
+            <span class="value">—</span>
+          </span>
+          <span id="header-realtime-status" class="header-realtime offline" data-i18n="noRealtime">Sense realtime</span>
+        </div>
+      </div>
+      <button id="btn-menu" type="button" aria-label="Obrir filtres" data-i18n-aria="openFilters">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="app">
+    <aside id="sidebar">
+      <div id="filtros-panel"></div>
+    </aside>
+    <div id="overlay"></div>
+    <main id="map-wrap">
+      <div id="map"></div>
+      <div id="map-banner" class="map-banner">
+        <div class="banner-inner">
+          <button type="button" class="banner-btn" id="banner-btn-basemap"
+                  aria-label="Mapa base"
+                  aria-expanded="false" aria-controls="banner-panel-basemap">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <polygon points="1,7 10,2 19,7 10,12"/>
+              <polyline points="1,12 10,17 19,12"/>
+              <line x1="1" y1="7" x2="1" y2="12"/>
+              <line x1="19" y1="7" x2="19" y2="12"/>
+            </svg>
+          </button>
+          <button type="button" class="banner-btn" id="banner-btn-legend"
+                  aria-label="Llegenda"
+                  aria-expanded="false" aria-controls="banner-panel-legend">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <circle cx="5" cy="6" r="2"/>
+              <line x1="9" y1="6" x2="18" y2="6"/>
+              <circle cx="5" cy="11" r="2"/>
+              <line x1="9" y1="11" x2="18" y2="11"/>
+              <circle cx="5" cy="16" r="2"/>
+              <line x1="9" y1="16" x2="18" y2="16"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="banner-panel" id="banner-panel-basemap">
+          <label class="banner-radio">
+            <input type="radio" name="basemap-mode" value="dark">
+            <span>Dark</span>
+          </label>
+          <label class="banner-radio">
+            <input type="radio" name="basemap-mode" value="light" checked>
+            <span>Voyager</span>
+          </label>
+          <label class="banner-radio">
+            <input type="radio" name="basemap-mode" value="satellite">
+            <span>Ortofoto</span>
+          </label>
+        </div>
+
+        <div class="banner-panel" id="banner-panel-legend">
+          <div class="legend-items"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

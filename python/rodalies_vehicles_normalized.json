@@ -1,0 +1,2800 @@
+[
+  {
+    "vehicle_id": "25542",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25542R2",
+    "posicio": {
+      "lat": 41.27745,
+      "lon": 1.9777229
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71601",
+    "next_stop_name": "Calafell",
+    "arrival_time": 48,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77153",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77153R2",
+    "posicio": {
+      "lat": 41.600082,
+      "lon": 2.2916722
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79102",
+    "next_stop_name": "Llinars del Vallès",
+    "arrival_time": 5,
+    "delay_minutes": 5,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77550",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77550R4",
+    "destinacio": "Sant Vicenç de Calders",
+    "posicio": {
+      "lat": 41.72026,
+      "lon": 1.826487
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78604",
+    "next_stop_name": "Sant Vicenç de Castellet",
+    "arrival_time": 46,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77155",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77155R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.53347,
+      "lon": 2.2177827
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79007",
+    "next_stop_name": "Montmeló",
+    "arrival_time": 4,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77157",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77157R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.53347,
+      "lon": 2.2177827
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79007",
+    "next_stop_name": "Montmeló",
+    "arrival_time": 14,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77432",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77432R4",
+    "destinacio": "Manresa",
+    "posicio": {
+      "lat": 41.587044,
+      "lon": 1.9165112
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78606",
+    "next_stop_name": "Vacarisses",
+    "arrival_time": 2,
+    "delay_minutes": 13,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "28532",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28532R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.30321,
+      "lon": 2.0106592
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71709",
+    "next_stop_name": "Viladecans",
+    "arrival_time": 44,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25660",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25660R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.673496,
+      "lon": 2.769029
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79605",
+    "next_stop_name": "Malgrat de Mar",
+    "arrival_time": 10,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77159",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77159R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.53347,
+      "lon": 2.2177827
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79007",
+    "next_stop_name": "Montmeló",
+    "arrival_time": 34,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77434",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77434R4",
+    "destinacio": "Manresa",
+    "posicio": {
+      "lat": 41.528614,
+      "lon": 2.1051986
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78704",
+    "next_stop_name": "Sabadell Centre",
+    "arrival_time": 2,
+    "delay_minutes": 10,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "28530",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28530R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.30321,
+      "lon": 2.0106592
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71709",
+    "next_stop_name": "Viladecans",
+    "arrival_time": 14,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25541",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25541R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.399246,
+      "lon": 2.1742892
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71802",
+    "next_stop_name": "Passeig de Gràcia",
+    "arrival_time": 11,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25540",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25540R2",
+    "posicio": {
+      "lat": 41.27745,
+      "lon": 1.9777229
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71601",
+    "next_stop_name": "Calafell",
+    "arrival_time": 18,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77436",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77436R4",
+    "destinacio": "Manresa",
+    "posicio": {
+      "lat": 41.38308,
+      "lon": 2.0479817
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72302",
+    "next_stop_name": "Sant Joan Despí",
+    "arrival_time": 3,
+    "delay_minutes": 35,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77742",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77742R4",
+    "destinacio": "Martorell Centre",
+    "posicio": {
+      "lat": 41.49266,
+      "lon": 2.1475983
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78707",
+    "next_stop_name": "Montcada i Reixac Santa Maria",
+    "arrival_time": 3,
+    "delay_minutes": 12,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "25750",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25750R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.42436,
+      "lon": 2.2305613
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79009",
+    "next_stop_name": "El Clot",
+    "arrival_time": 7,
+    "delay_minutes": 9,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77744",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77744R4",
+    "destinacio": "Martorell Centre",
+    "posicio": {
+      "lat": 41.56993,
+      "lon": 2.0143688
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78710",
+    "next_stop_name": "Terrassa Est",
+    "arrival_time": 2,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77746",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77746R4",
+    "destinacio": "Martorell Centre",
+    "posicio": {
+      "lat": 41.56993,
+      "lon": 2.0143688
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78710",
+    "next_stop_name": "Terrassa Est",
+    "arrival_time": 31,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77438",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77438R4",
+    "destinacio": "Manresa",
+    "posicio": {
+      "lat": 41.395763,
+      "lon": 2.0370147
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72301",
+    "next_stop_name": "Sant Feliu de Llobregat",
+    "arrival_time": 2,
+    "delay_minutes": 8,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "28370",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28370R2",
+    "posicio": {
+      "lat": 41.27745,
+      "lon": 1.9777229
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71701",
+    "next_stop_name": "Sitges",
+    "arrival_time": 57,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "15627",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V33527R4",
+    "destinacio": "Manresa",
+    "posicio": {
+      "lat": 41.72026,
+      "lon": 1.826487
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78600",
+    "next_stop_name": "Manresa",
+    "arrival_time": 59,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "15866",
+    "operador": "Rodalies",
+    "route_id": "51T0003R2N",
+    "route_short_name": "R2N",
+    "route_long_name": "Aeroport-Maçanet-Massanes",
+    "route_color": "D0DF00",
+    "trip_id": "5144V15866R2N",
+    "posicio": {
+      "lat": 41.772392,
+      "lon": 2.6741583
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79315",
+    "next_stop_name": "Portbou",
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "15870",
+    "operador": "Rodalies",
+    "route_id": "51T0003R2N",
+    "route_short_name": "R2N",
+    "route_long_name": "Aeroport-Maçanet-Massanes",
+    "route_color": "D0DF00",
+    "trip_id": "5144V15870R2N",
+    "posicio": {
+      "lat": 41.772392,
+      "lon": 2.6741583
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79314",
+    "next_stop_name": "Colera",
+    "arrival_time": 62,
+    "delay_minutes": 40,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77988",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77988R4",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.567463,
+      "lon": 2.03963
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78709",
+    "next_stop_name": "Sabadell Nord",
+    "arrival_time": 3,
+    "delay_minutes": 6,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77748",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77748R4",
+    "destinacio": "Martorell Centre",
+    "posicio": {
+      "lat": 41.56993,
+      "lon": 2.0143688
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78710",
+    "next_stop_name": "Terrassa Est",
+    "arrival_time": 61,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "15916",
+    "operador": "Rodalies",
+    "route_id": "51T0003R2N",
+    "route_short_name": "R2N",
+    "route_long_name": "Aeroport-Maçanet-Massanes",
+    "route_color": "D0DF00",
+    "trip_id": "5144V15916R2N",
+    "posicio": {
+      "lat": 41.772392,
+      "lon": 2.6741583
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79306",
+    "next_stop_name": "Sant Miquel de Fluvià",
+    "arrival_time": 1,
+    "delay_minutes": 31,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "28580",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28580R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.436115,
+      "lon": 2.1933901
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79009",
+    "next_stop_name": "El Clot",
+    "arrival_time": 23,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77540",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77540R4",
+    "destinacio": "Vilafranca del Penedès",
+    "posicio": {
+      "lat": 41.36865,
+      "lon": 2.0602896
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72301",
+    "next_stop_name": "Sant Feliu de Llobregat",
+    "arrival_time": 3,
+    "delay_minutes": 10,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77542",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77542R4",
+    "destinacio": "Sant Vicenç de Calders",
+    "posicio": {
+      "lat": 41.391907,
+      "lon": 2.1806386
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78805",
+    "next_stop_name": "Plaça de Catalunya",
+    "arrival_time": 2,
+    "delay_minutes": 3,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77544",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77544R4",
+    "destinacio": "Vilafranca del Penedès",
+    "posicio": {
+      "lat": 41.528614,
+      "lon": 2.1051986
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78705",
+    "next_stop_name": "Barberà del Vallès",
+    "arrival_time": 3,
+    "delay_minutes": 4,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "15918",
+    "operador": "Rodalies",
+    "route_id": "51T0003R2N",
+    "route_short_name": "R2N",
+    "route_long_name": "Aeroport-Maçanet-Massanes",
+    "route_color": "D0DF00",
+    "trip_id": "5144V15918R2N",
+    "destinacio": "Aeroport",
+    "posicio": {
+      "lat": 41.59969,
+      "lon": 2.291611
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79104",
+    "next_stop_name": "Sant Celoni",
+    "arrival_time": 16,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77546",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77546R4",
+    "destinacio": "Sant Vicenç de Calders",
+    "posicio": {
+      "lat": 41.60183,
+      "lon": 1.8939729
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78607",
+    "next_stop_name": "Vacarisses - Torreblanca",
+    "arrival_time": 2,
+    "delay_minutes": 2,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77304",
+    "operador": "Rodalies",
+    "route_id": "51T0015R3",
+    "route_short_name": "R3",
+    "route_long_name": "La Garriga - La Tor de Querol-Enveig",
+    "route_color": "E54A3C",
+    "trip_id": "5144V77304R3",
+    "destinacio": "La Garriga",
+    "posicio": {
+      "lat": 41.814796,
+      "lon": 2.2333581
+    },
+    "source": "vehicle position",
+    "next_stop_id": "77105",
+    "next_stop_name": "Centelles",
+    "arrival_time": 1,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+    },
+    "descripcio": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+  },
+  {
+    "vehicle_id": "77548",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77548R4",
+    "destinacio": "Vilafranca del Penedès",
+    "posicio": {
+      "lat": 41.72026,
+      "lon": 1.826487
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78604",
+    "next_stop_name": "Sant Vicenç de Castellet",
+    "arrival_time": 20,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "25649",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25649R1",
+    "destinacio": "Blanes",
+    "posicio": {
+      "lat": 41.379536,
+      "lon": 2.1411612
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78805",
+    "next_stop_name": "Plaça de Catalunya",
+    "arrival_time": 4,
+    "delay_minutes": 10,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25763",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25763R1",
+    "destinacio": "Mataró",
+    "posicio": {
+      "lat": 41.36431,
+      "lon": 2.1008937
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "arrival_time": 46,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "35549",
+    "operador": "Rodalies",
+    "route_id": "51T0015R3",
+    "route_short_name": "R3",
+    "route_long_name": "La Garriga - La Tor de Querol-Enveig",
+    "route_color": "E54A3C",
+    "trip_id": "5144V35549R3",
+    "destinacio": "Ribes de Freser",
+    "posicio": {
+      "lat": 42.19955,
+      "lon": 2.1864374
+    },
+    "source": "vehicle position",
+    "next_stop_id": "77301",
+    "next_stop_name": "Campdevànol",
+    "arrival_time": 6,
+    "delay_minutes": 5,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+    },
+    "descripcio": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+  },
+  {
+    "vehicle_id": "25765",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25765R1",
+    "destinacio": "Mataró",
+    "posicio": {
+      "lat": 41.36431,
+      "lon": 2.1008937
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "arrival_time": 58,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25444",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25444R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.32297,
+      "lon": 2.0669377
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71707",
+    "next_stop_name": "El Prat de Llobregat",
+    "arrival_time": 58,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25643",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25643R1",
+    "destinacio": "Blanes",
+    "posicio": {
+      "lat": 41.601646,
+      "lon": 2.6246321
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79603",
+    "next_stop_name": "Calella",
+    "arrival_time": 5,
+    "delay_minutes": 15,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "78620",
+    "operador": "Rodalies",
+    "route_id": "51T0023R8",
+    "route_short_name": "R8",
+    "route_long_name": "Martorell Central - Granollers Centre",
+    "route_color": "88016A",
+    "trip_id": "5144V78620R8",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.47901,
+      "lon": 1.9254532
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72210",
+    "next_stop_name": "Castellbisbal",
+    "arrival_time": 43,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25647",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25647R1",
+    "destinacio": "Maçanet - Massanes",
+    "posicio": {
+      "lat": 41.53325,
+      "lon": 2.4456325
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79501",
+    "next_stop_name": "Sant Andreu de Llavaneres",
+    "arrival_time": 6,
+    "delay_minutes": 6,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77176",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77176R2",
+    "posicio": {
+      "lat": 41.569424,
+      "lon": 2.27947
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79007",
+    "next_stop_name": "Montmeló",
+    "arrival_time": 3,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77178",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77178R2",
+    "posicio": {
+      "lat": 41.600082,
+      "lon": 2.2916722
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79101",
+    "next_stop_name": "Cardedeu",
+    "arrival_time": 2,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "35534",
+    "operador": "Rodalies",
+    "route_id": "51T0015R3",
+    "route_short_name": "R3",
+    "route_long_name": "La Garriga - La Tor de Querol-Enveig",
+    "route_color": "E54A3C",
+    "trip_id": "5144V35534R3",
+    "destinacio": "La Garriga",
+    "posicio": {
+      "lat": 42.193535,
+      "lon": 2.198034
+    },
+    "source": "vehicle position",
+    "next_stop_id": "77114",
+    "next_stop_name": "La Farga de Bebié",
+    "arrival_time": 11,
+    "delay_minutes": 6,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+    },
+    "descripcio": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+  },
+  {
+    "vehicle_id": "77334",
+    "operador": "Rodalies",
+    "route_id": "51T0015R3",
+    "route_short_name": "R3",
+    "route_long_name": "La Garriga - La Tor de Querol-Enveig",
+    "route_color": "E54A3C",
+    "trip_id": "5144V77334R3",
+    "destinacio": "La Garriga",
+    "posicio": {
+      "lat": 42.195812,
+      "lon": 2.195557
+    },
+    "source": "vehicle position",
+    "next_stop_id": "77114",
+    "next_stop_name": "La Farga de Bebié",
+    "arrival_time": 66,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+    },
+    "descripcio": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+  },
+  {
+    "vehicle_id": "25761",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25761R1",
+    "destinacio": "Mataró",
+    "posicio": {
+      "lat": 41.36431,
+      "lon": 2.1008937
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "arrival_time": 28,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77738",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77738R4",
+    "destinacio": "Martorell Centre",
+    "posicio": {
+      "lat": 41.38308,
+      "lon": 2.0479817
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72300",
+    "next_stop_name": "Molins de Rei",
+    "arrival_time": 6,
+    "delay_minutes": 22,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "25440",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25440R2",
+    "posicio": {
+      "lat": 41.32297,
+      "lon": 2.0669377
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72400",
+    "next_stop_name": "Aeroport",
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25442",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25442R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.32297,
+      "lon": 2.0669377
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71707",
+    "next_stop_name": "El Prat de Llobregat",
+    "arrival_time": 28,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "15007",
+    "operador": "Rodalies",
+    "route_id": "51T0015R3",
+    "route_short_name": "R3",
+    "route_long_name": "La Garriga - La Tor de Querol-Enveig",
+    "route_color": "E54A3C",
+    "trip_id": "5144V77307R3",
+    "destinacio": "Ripoll",
+    "posicio": {
+      "lat": 41.931114,
+      "lon": 2.248626
+    },
+    "source": "vehicle position",
+    "next_stop_id": "77110",
+    "next_stop_name": "Manlleu",
+    "arrival_time": 16,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+    },
+    "descripcio": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+  },
+  {
+    "vehicle_id": "25653",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25653R1",
+    "destinacio": "Blanes",
+    "posicio": {
+      "lat": 41.36431,
+      "lon": 2.1008937
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "arrival_time": 37,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25532",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25532R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.37951,
+      "lon": 2.1412168
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77538",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77538R4",
+    "destinacio": "Sant Vicenç de Calders",
+    "posicio": {
+      "lat": 41.43529,
+      "lon": 2.0024726
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72210",
+    "next_stop_name": "Castellbisbal",
+    "arrival_time": 4,
+    "delay_minutes": 25,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "25652",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25652R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.50672,
+      "lon": 2.4016483
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79410",
+    "next_stop_name": "Vilassar de Mar",
+    "arrival_time": 2,
+    "delay_minutes": 12,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "28369",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28369R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.399246,
+      "lon": 2.1742892
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71802",
+    "next_stop_name": "Passeig de Gràcia",
+    "arrival_time": 51,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25534",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25534R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.37951,
+      "lon": 2.1412168
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25654",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25654R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.53325,
+      "lon": 2.4456325
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79412",
+    "next_stop_name": "Cabrera de Mar - Vilassar de Mar",
+    "arrival_time": 8,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77161",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77161R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.53347,
+      "lon": 2.2177827
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79007",
+    "next_stop_name": "Montmeló",
+    "arrival_time": 44,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25536",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25536R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.27877,
+      "lon": 1.9793723
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71706",
+    "next_stop_name": "Gavà",
+    "arrival_time": 5,
+    "delay_minutes": 6,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25656",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25656R1",
+    "destinacio": "Maçanet - Massanes",
+    "posicio": {
+      "lat": 41.601646,
+      "lon": 2.6246321
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79601",
+    "next_stop_name": "Canet de Mar",
+    "arrival_time": 6,
+    "delay_minutes": 6,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25538",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25538R2",
+    "posicio": {
+      "lat": 41.27745,
+      "lon": 1.9777229
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71700",
+    "next_stop_name": "Vilanova i la Geltrú",
+    "arrival_time": 4,
+    "delay_minutes": 2,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25658",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25658R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.53325,
+      "lon": 2.4456325
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79412",
+    "next_stop_name": "Cabrera de Mar - Vilassar de Mar",
+    "arrival_time": 38,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "28528",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28528R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.37951,
+      "lon": 2.1412168
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71802",
+    "next_stop_name": "Passeig de Gràcia",
+    "arrival_time": 8,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25537",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25537R2",
+    "posicio": {
+      "lat": 41.27745,
+      "lon": 1.9777229
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71700",
+    "next_stop_name": "Vilanova i la Geltrú",
+    "arrival_time": 7,
+    "delay_minutes": 10,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "28363",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28363R2",
+    "posicio": {
+      "lat": 41.27877,
+      "lon": 1.9793723
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71704",
+    "next_stop_name": "Platja de Castelldefels",
+    "arrival_time": 4,
+    "delay_minutes": 10,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77440",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77440R4",
+    "destinacio": "Manresa",
+    "posicio": {
+      "lat": 41.455235,
+      "lon": 1.8756975
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72209",
+    "next_stop_name": "Martorell Centre",
+    "arrival_time": 6,
+    "delay_minutes": 3,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "78650",
+    "operador": "Rodalies",
+    "route_id": "51T0023R8",
+    "route_short_name": "R8",
+    "route_long_name": "Martorell Central - Granollers Centre",
+    "route_color": "88016A",
+    "trip_id": "5144V78650R8",
+    "destinacio": "Martorell Centre",
+    "posicio": {
+      "lat": 41.533474,
+      "lon": 2.2177799
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72508",
+    "next_stop_name": "Santa Perpètua de Mogoda Riera de Caldes",
+    "arrival_time": 6,
+    "delay_minutes": 9,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "28364",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28364R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.330997,
+      "lon": 2.0893226
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71708",
+    "next_stop_name": "Bellvitge | Gornal",
+    "arrival_time": 6,
+    "delay_minutes": 5,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77442",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77442R4",
+    "destinacio": "Manresa",
+    "posicio": {
+      "lat": 41.344524,
+      "lon": 1.7035463
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72205",
+    "next_stop_name": "La Granada",
+    "arrival_time": 10,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "78652",
+    "operador": "Rodalies",
+    "route_id": "51T0023R8",
+    "route_short_name": "R8",
+    "route_long_name": "Martorell Central - Granollers Centre",
+    "route_color": "88016A",
+    "trip_id": "5144V78652R8",
+    "destinacio": "Martorell Centre",
+    "posicio": {
+      "lat": 41.59969,
+      "lon": 2.2916095
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79007",
+    "next_stop_name": "Montmeló",
+    "arrival_time": 50,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "28367",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28367R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.399246,
+      "lon": 2.1742892
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71802",
+    "next_stop_name": "Passeig de Gràcia",
+    "arrival_time": 21,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "28440",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28440R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.354904,
+      "lon": 2.115462
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71707",
+    "next_stop_name": "El Prat de Llobregat",
+    "arrival_time": 4,
+    "delay_minutes": 3,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77444",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77444R4",
+    "destinacio": "Manresa",
+    "posicio": {
+      "lat": 41.186302,
+      "lon": 1.5250856
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72201",
+    "next_stop_name": "El Vendrell",
+    "arrival_time": 15,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "28368",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28368R2",
+    "posicio": {
+      "lat": 41.27745,
+      "lon": 1.9777229
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71701",
+    "next_stop_name": "Sitges",
+    "arrival_time": 27,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77640",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77640R4",
+    "destinacio": "Terrassa Estació del Nord",
+    "posicio": {
+      "lat": 41.47872,
+      "lon": 1.9255537
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72210",
+    "next_stop_name": "Castellbisbal",
+    "arrival_time": 13,
+    "delay_minutes": 4,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "25651",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25651R1",
+    "destinacio": "Maçanet - Massanes",
+    "posicio": {
+      "lat": 41.36431,
+      "lon": 2.1008937
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "arrival_time": 7,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "28365",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28365R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.37951,
+      "lon": 2.1412168
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71708",
+    "next_stop_name": "Bellvitge | Gornal",
+    "arrival_time": 7,
+    "delay_minutes": 3,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "28444",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28444R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.436115,
+      "lon": 2.1933901
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79009",
+    "next_stop_name": "El Clot",
+    "arrival_time": 38,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "28366",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28366R2",
+    "posicio": {
+      "lat": 41.27745,
+      "lon": 1.9777229
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71703",
+    "next_stop_name": "Garraf",
+    "arrival_time": 10,
+    "delay_minutes": 4,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25650",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25650R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.379536,
+      "lon": 2.1411612
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72305",
+    "next_stop_name": "L'Hospitalet de Llobregat",
+    "arrival_time": 9,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77642",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77642R4",
+    "destinacio": "Terrassa Estació del Nord",
+    "posicio": {
+      "lat": 41.47872,
+      "lon": 1.9255537
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72210",
+    "next_stop_name": "Castellbisbal",
+    "arrival_time": 22,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77644",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77644R4",
+    "destinacio": "Terrassa Estació del Nord",
+    "posicio": {
+      "lat": 41.47872,
+      "lon": 1.9255537
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72210",
+    "next_stop_name": "Castellbisbal",
+    "arrival_time": 52,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "28442",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28442R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.436115,
+      "lon": 2.1933901
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79009",
+    "next_stop_name": "El Clot",
+    "arrival_time": 8,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25748",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25748R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.37018,
+      "lon": 2.1304197
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72305",
+    "next_stop_name": "L'Hospitalet de Llobregat",
+    "arrival_time": 5,
+    "delay_minutes": 5,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "15261",
+    "operador": "Rodalies",
+    "route_id": "1.RG1",
+    "route_short_name": "RG1",
+    "route_long_name": "Portbou - L'Hospitalet de Llobregat",
+    "route_color": "007cc2",
+    "trip_id": "5144V15261RG1",
+    "destinacio": "Figueres",
+    "posicio": {
+      "lat": 41.772274,
+      "lon": 2.6740794
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79202",
+    "next_stop_name": "Sils",
+    "arrival_time": 6,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "78618",
+    "operador": "Rodalies",
+    "route_id": "51T0023R8",
+    "route_short_name": "R8",
+    "route_long_name": "Martorell Central - Granollers Centre",
+    "route_color": "88016A",
+    "trip_id": "5144V78618R8",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.477005,
+      "lon": 2.0257204
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72501",
+    "next_stop_name": "Rubí Can Vallhonrat",
+    "arrival_time": 1,
+    "delay_minutes": 9,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25543",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V25543R2",
+    "destinacio": "Granollers Centre",
+    "posicio": {
+      "lat": 41.399246,
+      "lon": 2.1742892
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71802",
+    "next_stop_name": "Passeig de Gràcia",
+    "arrival_time": 41,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25664",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25664R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.77248,
+      "lon": 2.673545
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79607",
+    "next_stop_name": "Tordera",
+    "arrival_time": 29,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "15260",
+    "operador": "Rodalies",
+    "route_id": "1.RG1",
+    "route_short_name": "RG1",
+    "route_long_name": "Portbou - L'Hospitalet de Llobregat",
+    "route_color": "007cc2",
+    "trip_id": "5144V15260RG1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 42.42452,
+      "lon": 3.1578164
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79315",
+    "next_stop_name": "Portbou",
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "35551",
+    "operador": "Rodalies",
+    "route_id": "51T0015R3",
+    "route_short_name": "R3",
+    "route_long_name": "La Garriga - La Tor de Querol-Enveig",
+    "route_color": "E54A3C",
+    "trip_id": "5144V35551R3",
+    "destinacio": "La Garriga",
+    "posicio": {
+      "lat": 41.760487,
+      "lon": 2.2491164
+    },
+    "source": "vehicle position",
+    "next_stop_id": "77105",
+    "next_stop_name": "Centelles",
+    "arrival_time": 45,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+    },
+    "descripcio": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+  },
+  {
+    "vehicle_id": "28578",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28578R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.409042,
+      "lon": 2.1873875
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79009",
+    "next_stop_name": "El Clot",
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77990",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77990R4",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.56993,
+      "lon": 2.0143688
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78700",
+    "next_stop_name": "Terrassa Estació del Nord",
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "28576",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28576R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.30931,
+      "lon": 2.0274873
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71706",
+    "next_stop_name": "Gavà",
+    "arrival_time": 1,
+    "delay_minutes": 7,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77636",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77636R4",
+    "destinacio": "Terrassa Estació del Nord",
+    "posicio": {
+      "lat": 41.513508,
+      "lon": 2.1183457
+    },
+    "source": "vehicle position",
+    "next_stop_id": "78703",
+    "next_stop_name": "Sabadell Sud",
+    "arrival_time": 4,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77638",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77638R4",
+    "destinacio": "Terrassa Estació del Nord",
+    "posicio": {
+      "lat": 41.366943,
+      "lon": 2.113119
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "arrival_time": 4,
+    "delay_minutes": 9,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "25639",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25639R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.707,
+      "lon": 2.7195327
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79200",
+    "next_stop_name": "Maçanet - Massanes",
+    "arrival_time": 9,
+    "delay_minutes": 19,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25759",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25759R1",
+    "destinacio": "Mataró",
+    "posicio": {
+      "lat": 41.36431,
+      "lon": 2.1008937
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "arrival_time": 16,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25752",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25752R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.42436,
+      "lon": 2.2305613
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79009",
+    "next_stop_name": "El Clot",
+    "arrival_time": 11,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77180",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77180R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.59969,
+      "lon": 2.2916093
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79007",
+    "next_stop_name": "Montmeló",
+    "arrival_time": 32,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25751",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25751R1",
+    "destinacio": "Mataró",
+    "posicio": {
+      "lat": 41.487606,
+      "lon": 2.3548977
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79410",
+    "next_stop_name": "Vilassar de Mar",
+    "arrival_time": 5,
+    "delay_minutes": 6,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25754",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25754R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.53325,
+      "lon": 2.4456325
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79412",
+    "next_stop_name": "Cabrera de Mar - Vilassar de Mar",
+    "arrival_time": 3,
+    "delay_minutes": 5,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77182",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77182R2",
+    "posicio": {
+      "lat": 41.600082,
+      "lon": 2.2916722
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79103",
+    "next_stop_name": "Palautordera",
+    "arrival_time": 24,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25753",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25753R1",
+    "destinacio": "Mataró",
+    "posicio": {
+      "lat": 41.468693,
+      "lon": 2.2867389
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79407",
+    "next_stop_name": "El Masnou",
+    "arrival_time": 2,
+    "delay_minutes": 3,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25756",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25756R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.53325,
+      "lon": 2.4456325
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79412",
+    "next_stop_name": "Cabrera de Mar - Vilassar de Mar",
+    "arrival_time": 28,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77184",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77184R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.59969,
+      "lon": 2.2916093
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79007",
+    "next_stop_name": "Montmeló",
+    "arrival_time": 62,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25755",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25755R1",
+    "destinacio": "Mataró",
+    "posicio": {
+      "lat": 41.411137,
+      "lon": 2.1903744
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79403",
+    "next_stop_name": "Sant Adrià de Besòs",
+    "arrival_time": 9,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "25758",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25758R1",
+    "destinacio": "L'Hospitalet de Llobregat",
+    "posicio": {
+      "lat": 41.53325,
+      "lon": 2.4456325
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79412",
+    "next_stop_name": "Cabrera de Mar - Vilassar de Mar",
+    "arrival_time": 58,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "77186",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V77186R2",
+    "posicio": {
+      "lat": 41.600082,
+      "lon": 2.2916722
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79103",
+    "next_stop_name": "Palautordera",
+    "arrival_time": 54,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "25757",
+    "operador": "Rodalies",
+    "route_id": "51T0001R1",
+    "route_short_name": "R1",
+    "route_long_name": "L'Hospitalet de Llobregat - Maçanet-Massanes",
+    "route_color": "7DBCEC",
+    "trip_id": "5144V25757R1",
+    "destinacio": "Mataró",
+    "posicio": {
+      "lat": 41.36431,
+      "lon": 2.1008937
+    },
+    "source": "vehicle position",
+    "next_stop_id": "71801",
+    "next_stop_name": "Barcelona Sants",
+    "arrival_time": 5,
+    "delay_minutes": 7,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "none"
+  },
+  {
+    "vehicle_id": "35547",
+    "operador": "Rodalies",
+    "route_id": "51T0015R3",
+    "route_short_name": "R3",
+    "route_long_name": "La Garriga - La Tor de Querol-Enveig",
+    "route_color": "E54A3C",
+    "trip_id": "5144V35547R3",
+    "posicio": {
+      "lat": 42.32073,
+      "lon": 2.015288
+    },
+    "source": "vehicle position",
+    "next_stop_id": "77306",
+    "next_stop_name": "La Molina",
+    "arrival_time": 14,
+    "delay_minutes": 15,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+    },
+    "descripcio": "A causa d'una incidència a la infraestructura, els trens amb origen o destinació La Tor de Querol iniciaran i finalitzaran el seu recorregut a l'estació de Puigcerdà. El trajecte entre ambdues estacions es realitzarà amb servei alternatiu per carretera.\n\nCirculació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol."
+  },
+  {
+    "vehicle_id": "28582",
+    "operador": "Rodalies",
+    "route_id": "51T0013R2",
+    "route_short_name": "R2",
+    "route_long_name": "Castelldefels - Granollers Centre",
+    "route_color": "07a64a",
+    "trip_id": "5144V28582R2",
+    "destinacio": "Castelldefels",
+    "posicio": {
+      "lat": 41.436115,
+      "lon": 2.1933901
+    },
+    "source": "vehicle position",
+    "next_stop_id": "79009",
+    "next_stop_name": "El Clot",
+    "arrival_time": 53,
+    "delay_minutes": 0,
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+    },
+    "descripcio": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.\n\nPer obres d'Adif a l'entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà."
+  },
+  {
+    "vehicle_id": "77740",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77740R4",
+    "destinacio": "Martorell Centre",
+    "posicio": {
+      "lat": 41.35999,
+      "lon": 2.0862818
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72303",
+    "next_stop_name": "Cornellà",
+    "arrival_time": 1,
+    "delay_minutes": 1,
+    "service_status": "Retards en el servei",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  },
+  {
+    "vehicle_id": "77983",
+    "operador": "Rodalies",
+    "route_id": "51T0005R4",
+    "route_short_name": "R4",
+    "route_long_name": "Sant Vicenç de Calders - Manresa",
+    "route_color": "F7A30D",
+    "trip_id": "5144V77983R4",
+    "destinacio": "Terrassa Estació del Nord",
+    "posicio": {
+      "lat": 41.36431,
+      "lon": 2.1008937
+    },
+    "source": "vehicle position",
+    "next_stop_id": "72305",
+    "next_stop_name": "L'Hospitalet de Llobregat",
+    "service_status": "Sense incidències",
+    "last_update": "2026-12-11T14:47:12.812503+00:00",
+    "alteracions": "active",
+    "descripcio_i18n": {
+      "es": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+    },
+    "descripcio": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat."
+  }
+]
