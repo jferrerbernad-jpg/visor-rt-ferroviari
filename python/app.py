@@ -185,6 +185,6 @@ if __name__ == "__main__":
 		).start()
 
 	handler = partial(RequestHandler, directory=str(WEB_ROOT))
-server = ThreadingHTTPServer(("0.0.0.0", API_PORT), handler)
-print(f"API escuchando en el puerto {API_PORT}", flush=True)
+	server = ThreadingHTTPServer(("0.0.0.0", API_PORT), handler)
+	print(f"API escuchando en el puerto {API_PORT}", flush=True)
 	server.serve_forever()
