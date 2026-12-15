@@ -26,7 +26,12 @@ TRIP_UPDATES_URL      = "https://gtfsrt.renfe.com/trip_updates.json"
 ALERTS_URL            = "https://gtfsrt.renfe.com/alerts.json"
 
 # GTFS estàtic de Rodalies (stops, routes, trips, stop_times)
-GTFS_DIR    = Path(r"C:\Users\CGIM06\Documents\Visor RT\projecte\gtfs_tmob")
+PROJECT_DIR = Path(__file__).resolve().parents[2]
+GTFS_DIR = PROJECT_DIR / "gtfs_tmob"
+print(f"[Rodalies] GTFS_DIR: {GTFS_DIR}")
+print(f"[Rodalies] Carpeta existe: {GTFS_DIR.exists()}")
+print(f"[Rodalies] stops.txt existe: {(GTFS_DIR / 'stops.txt').is_file()}")
+
 OUTPUT_FILE = Path(__file__).resolve().parents[1] / "rodalies_vehicles_normalized.json"
 TZ = "Europe/Madrid"
 RODALIES_AGENCY_IDS = {"ROD_1071"}
