@@ -1,3 +1,4 @@
+import os, sys
 import json
 import requests
 from pathlib import Path
@@ -25,6 +26,9 @@ else:
 
 FGC_API = "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets"
 GTFS_DIR = Path(__file__).resolve().parents[2] / "gtfs_tmob"
+schedules = load_operator_schedules(GTFS_DIR, prefixes=("FGC_",), use_cache=True)
+if os.environ.get("BUILD_CACHE_ONLY"):
+    sys.exit(0)
 
 
 # FGC Vehicle Positions
@@ -348,7 +352,6 @@ def eliminar_nulls(valor):
 
 
 vehicles = []
-schedules = load_operator_schedules(GTFS_DIR)
 
 
 for entity in feed.entity:
