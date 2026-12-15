@@ -225,6 +225,14 @@ TRIPS = {
     if trip.get("trip_id") is not None
 }
 
+LOCAL_TRIPS = {}
+with (GTFS_DIR / "trips.txt").open(encoding="utf-8-sig", newline="") as f:
+    for row in csv.DictReader(f):
+        if row.get("route_id", "").startswith("FGC_"):
+            tid = row["trip_id"]
+            LOCAL_TRIPS[tid] = row
+            LOCAL_TRIPS[tid.removeprefix("FGC_")] = row
+
 print(
     f"Entitats rebudes: "
     f"{len(feed.entity)}"
