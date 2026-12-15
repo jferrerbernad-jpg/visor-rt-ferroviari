@@ -184,9 +184,16 @@ class RequestHandler(SimpleHTTPRequestHandler):
 			return
 
 		# Archivos del visor
-		if path.startswith(("/html/", "/css/", "/js/", "/icons/")):
-			super().do_GET()
-			return
+		if path.startswith((
+		    "/html/",
+		    "/css/",
+		    "/js/",
+		    "/icons/",
+		    "/shapes/",
+		    "/gtfs_tmob/"
+		)):
+		    super().do_GET()
+		    return
 
 		self.send_error(404)
 
