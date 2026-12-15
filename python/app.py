@@ -100,44 +100,84 @@ def load_vehicles(path):
 	return data if isinstance(data, list) else None
 
 
+
 def refresh_source(name, source):
-	try:
-		result = subprocess.run(
-			[sys.executable, str(source["script"])],
-			cwd=PYTHON_DIR,
-			capture_output=True,
-			text=True,
-			timeout=120
-		)
-	except (OSError, subprocess.TimeoutExpired) as error:
-		print(f"[{name}] No se pudo actualizar: {error}", flush=True)
-		clear_failed_source(name)
-		return
+    try:
+        result = subprocess.run(
+            [sys.executable, "-u", str(source["script"])],
+            cwd=PYTHON_DIR,
+            capture_output=True,
+            text=True,
+            timeout=120
+        )
 
-	if result.returncode != 0:
-		details = (result.stderr or result.stdout).strip()
-		print(f"[{name}] Error al actualizar:\n{details[-1500:]}", flush=True)
-		clear_failed_source(name)
-		return
+    except subprocess.TimeoutExpired as error:
+        stdout = error.stdout or ""
+        stderr = error.stderr or ""
 
-	data = load_vehicles(source["data"])
-	if data is None:
-		print(f"[{name}] El archivo generado no contiene una lista JSON válida.", flush=True)
-		clear_failed_source(name)
-		return
+        if isinstance(stdout, bytes):
+            stdout = stdout.decode("utf-8", errors="replace")
 
-	with vehicles_lock:
-		vehicles_by_source[name] = data
+        if isinstance(stderr, bytes):
+            stderr = stderr.decode("utf-8", errors="replace")
 
-	print(f"[{name}] Vehículos actualizados: {len(data)}", flush=True)
+        print(
+            f"[{name}] Timeout después de 120 segundos.",
+            flush=True
+        )
+
+        details = (stdout + "\n" + stderr).strip()
+
+        if details:
+            print(
+                f"[{name}] Última salida del script:\n{details[-3000:]}",
+                flush=True
+            )
+
+        # Conservamos los últimos datos válidos.
+        return False
+
+    except OSError as error:
+        print(f"[{name}] Error de ejecución: {error}", flush=True)
+        return False
+
+    if result.returncode != 0:
+        details = (result.stderr or result.stdout).strip()
+        print(
+            f"[{name}] Error al actualizar:\n{details[-3000:]}",
+            flush=True
+        )
+        return False
+
+    data = load_vehicles(source["data"])
+
+    if data is None:
+        print(
+            f"[{name}] El archivo generado no contiene una lista JSON válida.",
+            flush=True
+        )
+        return False
+
+    with vehicles_lock:
+        vehicles_by_source[name] = data
+
+    print(f"[{name}] Vehículos actualizados: {len(data)}", flush=True)
+    return True
 
 
 def update_source_loop(name, source, interval_ms):
-	while True:
-		started = time.monotonic()
-		refresh_source(name, source)
-		remaining = interval_ms / 1000 - (time.monotonic() - started)
-		time.sleep(max(0, remaining))
+    while True:
+        started = time.monotonic()
+        success = refresh_source(name, source)
+
+        elapsed = time.monotonic() - started
+        remaining = interval_ms / 1000 - elapsed
+
+        # Si falla, esperamos otro intervalo antes de reintentar.
+        if not success:
+            time.sleep(interval_ms / 1000)
+        else:
+            time.sleep(max(0, remaining))
 
 
 class RequestHandler(SimpleHTTPRequestHandler):
