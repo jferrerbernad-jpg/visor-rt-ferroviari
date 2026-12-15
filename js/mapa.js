@@ -34,7 +34,7 @@ const TRANSIT_SHAPE_FILES = [
     vehiclesPath: '../python/tram_vehicles_normalized.json'
   }
 ];
-const API_BASE_URL = 'http://127.0.0.1:5501';
+const API_BASE_URL = window.location.origin;
 const VEHICLE_LAYERS = ['vehicle-points'];
 const map = new maplibregl.Map({
   container: 'map',
