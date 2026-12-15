@@ -32,6 +32,14 @@ schedules = load_operator_schedules(GTFS_DIR, prefixes=("FGC_",), use_cache=True
 if os.environ.get("BUILD_CACHE_ONLY"):
     sys.exit(0)
 
+FGC_COLORS = {
+    "L6": "797FBC", "L7": "B2600B", "L8": "E274AA", "L12": "B2AED3",
+    "R5": "3DBFC3", "R50": "00738A", "R53": "3DBFC3",
+    "R6": "B3B3B3", "R60": "5B5B5B", "R63": "B3B3B3",
+    "RL1": "FF8000", "FV": "0A57A3",
+    "L1": "000000", "MM": "000000", "BUSBV": "000000",
+}
+
 
 # FGC Vehicle Positions
 VEHICLE_POSITIONS_URL = "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/vehicle-positions-gtfs_realtime/files/d286964db2d107ecdb1344bf02f7b27b"
@@ -439,21 +447,16 @@ for entity in feed.entity:
     # INFORMACIÓ DE LA RUTA
     # --------------------------------------------------------
     
-    route_info = (
-        ROUTES.get(str(route_id))
-        or ROUTES_NORM.get(_norm_route_id(route_id))
-        or {}
+    route_info = ROUTES.get(str(route_id)) or {}
+    route_code = str(
+        route_info.get("route_short_name")
+        or str(route_id or "").removeprefix("FGC_")
+    ).upper()
+    route_short_name = route_info.get("route_short_name") or (
+        route_code if route_code in FGC_COLORS else None
     )
-    static_route = (
-        STATIC_ROUTES.get(_norm_route_id(route_id))
-        or STATIC_ROUTES.get(str(route_info.get("route_short_name") or "").upper())
-        or {}
-    )
-
-    route_short_name = route_info.get("route_short_name") or static_route.get("route_short_name")
-    route_long_name = route_info.get("route_long_name") or static_route.get("route_long_name")
-    route_color = static_route.get("route_color") or route_info.get("route_color") or ""
-    route_color = str(route_color).lstrip("#") or None
+    route_long_name = route_info.get("route_long_name")
+    route_color = FGC_COLORS.get(route_code) or route_info.get("route_color")
 
     # --------------------------------------------------------
     # NEXT STOP FROM TRIP UPDATES
