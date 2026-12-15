@@ -525,18 +525,29 @@ function updateTransitShapes(visibleVehicles) {
   if (!source || !transitShapesData) return;
 
   let features = transitShapesData.features;
+
   if (vehicleFilters.hasActiveFilters()) {
-    const visibleRoutes = new Set(visibleVehicles.map(feature => {
-      const properties = feature.properties || {};
-      return `${String(properties.operador || '').trim().toUpperCase()}|${normRouteId(properties.route_id)}`;
-    }));
+    const visibleOperators = new Set(
+      visibleVehicles.map(feature =>
+        String(feature.properties.operador || '')
+          .trim()
+          .toUpperCase()
+      )
+    );
+
     features = features.filter(feature => {
-      const properties = feature.properties || {};
-      const routeKey = `${String(properties.operator || '').trim().toUpperCase()}|${normRouteId(properties.route_id)}`;
-      return visibleRoutes.has(routeKey);
+      const operator = String(feature.properties.operator || '')
+        .trim()
+        .toUpperCase();
+
+      return visibleOperators.has(operator);
     });
   }
-  source.setData({ type: 'FeatureCollection', features });
+
+  source.setData({
+    type: 'FeatureCollection',
+    features
+  });
 }
 
 function updateRouteLegend(visibleVehicles) {
