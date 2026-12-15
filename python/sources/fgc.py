@@ -416,11 +416,12 @@ for entity in feed.entity:
     # INFORMACIÓ DEL TRIP
     # --------------------------------------------------------
 
-    trip_info = TRIPS.get(
-        str(trip_id),
-        {}
+    trip_info = (
+        TRIPS.get(str(trip_id))
+        or LOCAL_TRIPS.get(str(trip_id))
+        or LOCAL_TRIPS.get(str(trip_id).removeprefix("FGC_"))
+        or {}
     )
-
 
     if not route_id:
 
