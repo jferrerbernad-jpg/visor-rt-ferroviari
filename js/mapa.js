@@ -444,6 +444,12 @@ async function loadTransitShapes() {
               && /^\d+$/.test(String(routeLabel || '').trim())
               ? `T${String(routeLabel).trim()}`
               : routeLabel;
+            
+            const finalColor = overrideColor(
+              config.operator,
+              normalizedRouteLabel,
+              routeColor
+            );
 
             return {
               ...feature,
@@ -455,8 +461,8 @@ async function loadTransitShapes() {
                   config.operator,
                   normalizedRouteLabel
                 ),
-                label_bg: routeLabelImageId(routeColor),
-                route_color: routeColor
+                label_bg: routeLabelImageId(finalColor),
+                route_color: finalColor
               }
             };
           });
@@ -536,7 +542,11 @@ function toVehicleFeatures(vehicles) {
       geometry: { type: 'Point', coordinates: [longitude, latitude] },
       properties: {
         ...vehicle,
-        route_color: /^[0-9a-f]{6}$/i.test(color) ? `#${color}` : '#64748b'
+          route_color: overrideColor(
+          vehicle.operador,
+          vehicle.route_short_name,
+          /^[0-9a-f]{6}$/i.test(color) ? `#${color}` : '#64748b'
+        )
       }
     }];
   });
