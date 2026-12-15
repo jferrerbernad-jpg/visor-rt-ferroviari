@@ -62,13 +62,36 @@ PARAULES_BUIDES = {"de", "del", "la", "les", "el", "els", "l", "d", "i"}
 # ============================================================
 
 def carregar_credencials(nom=".env.tbs"):
-    config = {}
-    for linia in (AQUI / nom).read_text(encoding="utf-8").splitlines():
-        linia = linia.strip()
-        if linia and not linia.startswith("#") and "=" in linia:
-            clau, valor = linia.split("=", 1)
-            config[clau.strip()] = valor.strip().strip("\"'")
-    return config["CLIENT_ID"], config["CLIENT_SECRET"]
+
+    # 1. Intentar obtener credenciales de Render
+    client_id = os.environ.get("CLIENT_ID", "").strip()
+    client_secret = os.environ.get("CLIENT_SECRET", "").strip()
+
+    if client_id and client_secret:
+        return client_id, client_secret
+
+    # 2. Si no existen, utilizar el archivo local
+    fitxer = AQUI / nom
+
+    if fitxer.exists():
+        config = {}
+
+        for linia in fitxer.read_text(encoding="utf-8").splitlines():
+            linia = linia.strip()
+
+            if linia and not linia.startswith("#") and "=" in linia:
+                clau, valor = linia.split("=", 1)
+                config[clau.strip()] = valor.strip().strip("\"'")
+
+        client_id = config.get("CLIENT_ID", "").strip()
+        client_secret = config.get("CLIENT_SECRET", "").strip()
+
+        if client_id and client_secret:
+            return client_id, client_secret
+
+    raise RuntimeError(
+        "Falten les credencials TRAM: CLIENT_ID i CLIENT_SECRET."
+    )
 
 
 def obtenir_token(client_id, client_secret):
