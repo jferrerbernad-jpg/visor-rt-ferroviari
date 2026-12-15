@@ -56,6 +56,12 @@ const COLOR_OVERRIDES = {
   'FGC|FV': '#0A57A3'
 };
 
+// FGC: shapes que al fitxer no porten route_id
+const FGC_SHAPE_ROUTES = {
+  '100057': 'R63',
+  '100058': 'R53'
+};
+
 function overrideColor(operator, label, color) {
   const line = String(label || '').trim().toUpperCase().split(' ')[0];
   const key = `${String(operator || '').trim().toUpperCase()}|${line}`;
@@ -241,6 +247,7 @@ async function fetchShapeText(path) {
 function routeIdFromShape(operator, properties) {
   if (properties.route_id) return String(properties.route_id).trim();
   const shapeId = String(properties.shape_id || '');
+  if (operator === 'FGC') return FGC_SHAPE_ROUTES[shapeId] || '';
   if (operator === 'TMB') {
     const match = shapeId.match(/^TMB_1\.(\d+)\./i);
     return match ? `TMB_1.${match[1]}.1` : '';
