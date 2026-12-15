@@ -35,13 +35,25 @@ const API_BASE_URL = window.location.origin;
 
 // Colors forçats per línia (operador|línia). Posa aquí el color amb més contrast.
 const COLOR_OVERRIDES = {
-  'TMB|L5': '#4DA3FF'     
+  'TMB|L5': '#4DA3FF',
   'TRAM|T1': '#00A99D',
   'TRAM|T2': '#00A99D',
   'TRAM|T3': '#00A99D',
   'TRAM|T4': '#00A99D',
   'TRAM|T5': '#00A99D',
-  'TRAM|T6': '#00A99D'
+  'TRAM|T6': '#00A99D',
+  'FGC|L6': '#797FBC',
+  'FGC|L7': '#B2600B',
+  'FGC|L8': '#E274AA',
+  'FGC|L12': '#B2AED3',
+  'FGC|R5': '#3DBFC3',
+  'FGC|R50': '#00738A',
+  'FGC|R53': '#3DBFC3',
+  'FGC|R6': '#B3B3B3',
+  'FGC|R60': '#5B5B5B',
+  'FGC|R63': '#B3B3B3',
+  'FGC|RL1': '#FF8000',
+  'FGC|FV': '#0A57A3'
 };
 
 function overrideColor(operator, label, color) {
