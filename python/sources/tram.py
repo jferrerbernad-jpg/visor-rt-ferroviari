@@ -39,7 +39,7 @@ TZ_SERVEI = ZoneInfo("Europe/Madrid")
 TOLERANCIA_PASSADA_S = 300   # arribades passades fins a 5 min es mostren com a 0
 MAX_ETA_MIN = 180            # per sobre d'això es considera un error de dia/parada
 
-ROUTE_COLOR = "#008076"      # color únic per a totes les línies de TRAM
+ROUTE_COLOR = "#00A99D"      # color únic per a totes les línies de TRAM
 
 # Prefix dels identificadors del GTFS estàtic per xarxa (ID de l'API -> prefix)
 PREFIX_XARXA = {1: "TBX", 2: "TBS"}
