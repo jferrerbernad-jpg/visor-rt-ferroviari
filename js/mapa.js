@@ -32,6 +32,18 @@ const TRANSIT_SHAPE_FILES = [
   }
 ];
 const API_BASE_URL = window.location.origin;
+
+// Colors forçats per línia (operador|línia). Posa aquí el color amb més contrast.
+const COLOR_OVERRIDES = {
+  'TMB|L5': '#4DA3FF'
+};
+
+function overrideColor(operator, label, color) {
+  const line = String(label || '').trim().toUpperCase().split(' ')[0];
+  const key = `${String(operator || '').trim().toUpperCase()}|${line}`;
+  return COLOR_OVERRIDES[key] || color;
+}
+
 function normRouteId(value) {
   return String(value || '').trim().toUpperCase().replace(/^FGC_/, '');
 }
