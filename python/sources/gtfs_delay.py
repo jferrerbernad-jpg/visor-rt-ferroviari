@@ -1,7 +1,8 @@
 import csv
 import math
 import unicodedata
-import os, pickle
+import os
+import pickle
 from collections import defaultdict
 from datetime import datetime, time, timedelta, timezone
 from pathlib import Path
