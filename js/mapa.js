@@ -13,25 +13,21 @@ const TRANSIT_SHAPES_LAYER = 'transit-shapes-line';
 const TRANSIT_SHAPE_FILES = [
   {
     operator: 'FGC',
-    shapesPath: '../shapes/fgc_shapes.json',
-    vehiclesPath: '../python/fgc_vehicles_normalized.json'
+    shapesPath: '/shapes/fgc_shapes.json'
   },
   {
     operator: 'TMB',
-    shapesPath: '../shapes/tmb_shapes.geojson',
-    vehiclesPath: '../python/tmb_metro_vehicles_normalized.json',
-    routeCatalogPath: '../gtfs_tmob/agen_TMB_/routes.txt',
+    shapesPath: '/shapes/tmb_shapes.geojson',
+    routeCatalogPath: '/gtfs_tmob/agen_TMB_/routes.txt',
     points: true
   },
   {
     operator: 'Rodalies',
-    shapesPath: '../shapes/rod_shapes.json',
-    vehiclesPath: '../python/rodalies_vehicles_normalized.json'
+    shapesPath: '/shapes/rod_shapes.json'
   },
   {
     operator: 'TRAM',
-    shapesPath: '../shapes/tram_shapes_v2.geojson',
-    vehiclesPath: '../python/tram_vehicles_normalized.json'
+    shapesPath: '/shapes/tram_shapes_v2.geojson'
   }
 ];
 const API_BASE_URL = window.location.origin;
@@ -326,80 +322,140 @@ function pointShapesToLines(shapes, operator) {
 
 async function loadTransitShapes() {
   try {
-    const operatorFeatures = await Promise.all(TRANSIT_SHAPE_FILES.map(async config => {
-      const [shapes, vehicles, routeCatalog] = await Promise.all([
-        fetchShapeData(config.shapesPath),
-        fetchShapeData(config.vehiclesPath),
-        config.routeCatalogPath ? fetchShapeText(config.routeCatalogPath) : Promise.resolve('')
-      ]);
-      if (shapes?.type !== 'FeatureCollection' || !Array.isArray(shapes.features)) {
-        throw new Error(`El fitxer de shapes ${config.operator} no és un GeoJSON FeatureCollection vàlid.`);
-      }
-      if (!Array.isArray(vehicles)) {
-        throw new Error(`El fitxer normalitzat de ${config.operator} no és una llista vàlida.`);
-      }
+    // Obtener vehículos desde la API para recuperar colores y nombres de línea.
+    // Si la API todavía no tiene datos, las geometrías se cargarán igualmente.
+    let vehicles = [];
 
-      const routeColors = new Map();
-      const routeLabels = new Map();
-      vehicles.forEach(vehicle => {
-        const routeId = String(vehicle.route_id || '').trim().toUpperCase();
-        const color = String(vehicle.route_color || '').replace(/^#/, '');
-        if (routeId && /^[0-9a-f]{6}$/i.test(color)) {
-          routeColors.set(routeId, `#${color}`);
-        }
-        const label = String(vehicle.route_short_name || vehicle.route_id || '').trim();
-        if (routeId && label) routeLabels.set(routeId, label);
+    try {
+      const response = await fetch(`${API_BASE_URL}/api/vehicles`, {
+        cache: 'no-store'
       });
-      if (routeCatalog) {
-        parseTmbRouteCatalog(routeCatalog).forEach(route => {
-          routeLabels.set(route.routeId, route.routeName);
-          if (/^[0-9a-f]{6}$/i.test(route.routeColor)) {
-            routeColors.set(route.routeId, `#${route.routeColor}`);
+
+      if (response.ok) {
+        const data = await response.json();
+
+        if (Array.isArray(data)) {
+          vehicles = data;
+        }
+      }
+    } catch (error) {
+      console.warn('No se han podido obtener los vehículos para completar las líneas.', error);
+    }
+
+    const operatorFeatures = await Promise.all(
+      TRANSIT_SHAPE_FILES.map(async config => {
+        const [shapes, routeCatalog] = await Promise.all([
+          fetchShapeData(config.shapesPath),
+          config.routeCatalogPath
+            ? fetchShapeText(config.routeCatalogPath)
+            : Promise.resolve('')
+        ]);
+
+        if (shapes?.type !== 'FeatureCollection' || !Array.isArray(shapes.features)) {
+          throw new Error(
+            `El fitxer de shapes ${config.operator} no és un GeoJSON FeatureCollection vàlid.`
+          );
+        }
+
+        const operatorNames = config.operator === 'Rodalies'
+          ? ['RODALIES', 'RENFE']
+          : [config.operator.toUpperCase()];
+
+        const operatorVehicles = vehicles.filter(vehicle =>
+          operatorNames.includes(String(vehicle.operador || '').trim().toUpperCase())
+        );
+
+        const routeColors = new Map();
+        const routeLabels = new Map();
+
+        operatorVehicles.forEach(vehicle => {
+          const routeId = String(vehicle.route_id || '').trim().toUpperCase();
+          const color = String(vehicle.route_color || '').replace(/^#/, '');
+
+          if (routeId && /^[0-9a-f]{6}$/i.test(color)) {
+            routeColors.set(routeId, `#${color}`);
+          }
+
+          const label = String(
+            vehicle.route_short_name || vehicle.route_id || ''
+          ).trim();
+
+          if (routeId && label) {
+            routeLabels.set(routeId, label);
           }
         });
-      }
 
-      const features = config.points
-        ? pointShapesToLines(shapes, config.operator)
-        : shapes.features;
-      return features
-        .filter(feature => {
-          if (config.operator !== 'TRAM') return true;
-          const routeId = routeIdFromShape(config.operator, feature.properties || {});
-          return /^[1-6]$/.test(routeId);
-        })
-        .map(feature => {
-          const properties = feature.properties || {};
-          const routeId = routeIdFromShape(config.operator, properties);
-          const shapeColor = String(properties.route_color || '').replace(/^#/, '');
-          const routeKey = routeId.toUpperCase();
-          const routeColor = routeColors.get(routeId.toUpperCase())
-            || (/^[0-9a-f]{6}$/i.test(shapeColor) ? `#${shapeColor}` : '#64748b');
-          const routeLabel = routeLabels.get(routeKey)
-            || fallbackRouteLabel(config.operator, routeId);
-          const normalizedRouteLabel = config.operator === 'TRAM'
-            && /^\d+$/.test(String(routeLabel || '').trim())
-            ? `T${String(routeLabel).trim()}`
-            : routeLabel;
-          return {
-            ...feature,
-            properties: {
-              ...properties,
-              operator: config.operator,
-              route_id: routeId,
-              route_label: simplifyRouteLabel(config.operator, normalizedRouteLabel),
-              label_bg: routeLabelImageId(routeColor),
-              route_color: routeColor
+        if (routeCatalog) {
+          parseTmbRouteCatalog(routeCatalog).forEach(route => {
+            routeLabels.set(route.routeId, route.routeName);
+
+            if (/^[0-9a-f]{6}$/i.test(route.routeColor)) {
+              routeColors.set(route.routeId, `#${route.routeColor}`);
             }
-          };
-        });
-    }));
+          });
+        }
+
+        const features = config.points
+          ? pointShapesToLines(shapes, config.operator)
+          : shapes.features;
+
+        return features
+          .filter(feature => {
+            if (config.operator !== 'TRAM') return true;
+
+            const routeId = routeIdFromShape(
+              config.operator,
+              feature.properties || {}
+            );
+
+            return /^[1-6]$/.test(routeId);
+          })
+          .map(feature => {
+            const properties = feature.properties || {};
+            const routeId = routeIdFromShape(config.operator, properties);
+            const shapeColor = String(properties.route_color || '').replace(/^#/, '');
+            const routeKey = routeId.toUpperCase();
+
+            const routeColor = routeColors.get(routeKey)
+              || (/^[0-9a-f]{6}$/i.test(shapeColor)
+                ? `#${shapeColor}`
+                : '#64748b');
+
+            const routeLabel = routeLabels.get(routeKey)
+              || fallbackRouteLabel(config.operator, routeId);
+
+            const normalizedRouteLabel = config.operator === 'TRAM'
+              && /^\d+$/.test(String(routeLabel || '').trim())
+              ? `T${String(routeLabel).trim()}`
+              : routeLabel;
+
+            return {
+              ...feature,
+              properties: {
+                ...properties,
+                operator: config.operator,
+                route_id: routeId,
+                route_label: simplifyRouteLabel(
+                  config.operator,
+                  normalizedRouteLabel
+                ),
+                label_bg: routeLabelImageId(routeColor),
+                route_color: routeColor
+              }
+            };
+          });
+      })
+    );
 
     transitShapesData = {
       type: 'FeatureCollection',
       features: operatorFeatures.flat()
     };
-    if (mapReady) addTransitShapesLayer();
+
+    if (mapReady) {
+      addTransitShapesLayer();
+    }
+
   } catch (error) {
     console.error(error);
   }
