@@ -1,4 +1,6 @@
-import os, sys
+import csv
+import os
+import sys
 import json
 import requests
 from pathlib import Path
@@ -133,6 +135,18 @@ ROUTES = {
     if route.get("route_id") is not None
 }
 
+def _norm_route_id(value):
+    return str(value or "").strip().removeprefix("FGC_")
+
+
+ROUTES_NORM = {_norm_route_id(k): v for k, v in ROUTES.items()}
+
+STATIC_ROUTES = {}
+with (GTFS_DIR / "routes.txt").open(encoding="utf-8-sig", newline="") as f:
+    for row in csv.DictReader(f):
+        if row.get("route_id", "").startswith("FGC_"):
+            STATIC_ROUTES[_norm_route_id(row["route_id"])] = row
+            STATIC_ROUTES[(row.get("route_short_name") or "").strip().upper()] = row
 
 # ============================================================
 # 7. DESCARGAR TRIP UPDATES FGC
@@ -415,33 +429,22 @@ for entity in feed.entity:
     # --------------------------------------------------------
     # INFORMACIÓ DE LA RUTA
     # --------------------------------------------------------
-
-    route_info = ROUTES.get(
-        str(route_id),
-        {}
+    
+    route_info = (
+        ROUTES.get(str(route_id))
+        or ROUTES_NORM.get(_norm_route_id(route_id))
+        or {}
+    )
+    static_route = (
+        STATIC_ROUTES.get(_norm_route_id(route_id))
+        or STATIC_ROUTES.get(str(route_info.get("route_short_name") or "").upper())
+        or {}
     )
 
-
-    route_short_name = (
-        route_info.get(
-            "route_short_name"
-        )
-    )
-
-
-    route_long_name = (
-        route_info.get(
-            "route_long_name"
-        )
-    )
-
-
-    route_color = (
-        route_info.get(
-            "route_color"
-        )
-    )
-
+    route_short_name = route_info.get("route_short_name") or static_route.get("route_short_name")
+    route_long_name = route_info.get("route_long_name") or static_route.get("route_long_name")
+    route_color = static_route.get("route_color") or route_info.get("route_color") or ""
+    route_color = str(route_color).lstrip("#") or None
 
     # --------------------------------------------------------
     # NEXT STOP FROM TRIP UPDATES
