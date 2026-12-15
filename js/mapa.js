@@ -1,5 +1,5 @@
 const BASE_MAPS = {
-  dark: 'https://api.maptiler.com/maps/019cd78e-b73a-7215-b550-59738d05b9d5/style.json?key=PWugjwqGJtkv1gAYBrrC',
+  dark: 'https://api.maptiler.com/maps/01a279fa-e0dc-7deb-8009-72714408156b/style.json?key=PWugjwqGJtkv1gAYBrrC',
   light: 'https://basemaps.cartocdn.com/gl/voyager-gl-style/style.json',
   satellite: {
       version: 8,
