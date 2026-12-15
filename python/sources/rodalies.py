@@ -1,6 +1,9 @@
 from collections import defaultdict
 import json
 import re
+import os
+import pickle
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -237,6 +240,54 @@ def afegir_alertes_rodalies(vehicle, route_id, stop_id, per_route, per_stop):
 def llegir(nom, **kw):
     return pd.read_csv(GTFS_DIR / nom, dtype=str, keep_default_na=False, **kw)
 
+CACHE_FILE = Path(__file__).resolve().parents[1] / "cache" / "rodalies_stop_times.pkl"
+CACHE_NAMES = (
+    "SCHEDULED", "ROUTE_STOP_SCHEDULES", "TRIP_LAST_STOPS", "TRIP_LAST_SEQUENCES",
+)
+
+
+def cache_signature():
+    return [
+        (n, (GTFS_DIR / n).stat().st_size)
+        for n in ("routes.txt", "trips.txt", "stop_times.txt")
+    ]
+
+
+def carregar_cache():
+    try:
+        with CACHE_FILE.open("rb") as f:
+            data = pickle.load(f)
+        if data.get("signature") == cache_signature():
+            return data["values"]
+    except Exception:
+        pass
+    return None
+
+
+def desar_cache(values):
+    try:
+        CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
+        tmp = CACHE_FILE.with_suffix(".tmp")
+        with tmp.open("wb") as f:
+            pickle.dump(
+                {"signature": cache_signature(), "values": values},
+                f, protocol=pickle.HIGHEST_PROTOCOL,
+            )
+        os.replace(tmp, CACHE_FILE)
+    except OSError as error:
+        print(f"[Rodalies] No s'ha pogut desar la cache: {error}", flush=True)
+
+
+def llegir_stop_times(trips):
+    """Llegeix stop_times.txt per blocs i només retorna les files dels trips de Rodalies."""
+    keys = set(trips)
+    cols = ["trip_id", "stop_id", "arrival_time", "departure_time", "stop_sequence"]
+    for chunk in pd.read_csv(
+        GTFS_DIR / "stop_times.txt", dtype=str, keep_default_na=False,
+        usecols=cols, chunksize=200_000,
+    ):
+        yield from chunk[chunk["trip_id"].isin(keys)].itertuples()
+
 
 def segons_gtfs(value):
     if not value:
@@ -274,12 +325,19 @@ TRIPS = {
 }
 
 # Horari programat per (trip_id, stop_id), per al fallback amb delay
-SCHEDULED = {}
-ROUTE_STOP_SCHEDULES = defaultdict(list)
-TRIP_LAST_STOPS = {}
-TRIP_LAST_SEQUENCES = {}
-for r in llegir("stop_times.txt").itertuples():
-    if r.trip_id in TRIPS:
+_cache = carregar_cache()
+if _cache:
+    SCHEDULED = _cache["SCHEDULED"]
+    ROUTE_STOP_SCHEDULES = _cache["ROUTE_STOP_SCHEDULES"]
+    TRIP_LAST_STOPS = _cache["TRIP_LAST_STOPS"]
+    TRIP_LAST_SEQUENCES = _cache["TRIP_LAST_SEQUENCES"]
+    print("[Rodalies] stop_times carregat des de la cache", flush=True)
+else:
+    SCHEDULED = {}
+    ROUTE_STOP_SCHEDULES = defaultdict(list)
+    TRIP_LAST_STOPS = {}
+    TRIP_LAST_SEQUENCES = {}
+    for r in llegir_stop_times(TRIPS):
         scheduled_time = r.arrival_time or r.departure_time
         SCHEDULED[(r.trip_id, r.stop_id)] = scheduled_time
         scheduled_seconds = segons_gtfs(scheduled_time)
@@ -293,6 +351,10 @@ for r in llegir("stop_times.txt").itertuples():
         if sequence > TRIP_LAST_SEQUENCES.get(r.trip_id, -1):
             TRIP_LAST_SEQUENCES[r.trip_id] = sequence
             TRIP_LAST_STOPS[r.trip_id] = r.stop_id
+    desar_cache({name: globals()[name] for name in CACHE_NAMES})
+
+if os.environ.get("BUILD_CACHE_ONLY"):
+    sys.exit(0)
 
 TRIP_DESTINATIONS = {}
 STATIC_DESTINATIONS_BY_FEED_ID = defaultdict(set)
