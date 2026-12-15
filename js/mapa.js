@@ -485,11 +485,11 @@ function updateTransitShapes(visibleVehicles) {
   if (vehicleFilters.hasActiveFilters()) {
     const visibleRoutes = new Set(visibleVehicles.map(feature => {
       const properties = feature.properties || {};
-      return `${String(properties.operador || '').trim().toUpperCase()}|${String(properties.route_id || '').trim().toUpperCase()}`;
+      return `${String(properties.operador || '').trim().toUpperCase()}|${normRouteId(properties.route_id)}`;
     }));
     features = features.filter(feature => {
       const properties = feature.properties || {};
-      const routeKey = `${String(properties.operator || '').trim().toUpperCase()}|${String(properties.route_id || '').trim().toUpperCase()}`;
+      const routeKey = `${String(properties.operator || '').trim().toUpperCase()}|${normRouteId(properties.route_id)}`;
       return visibleRoutes.has(routeKey);
     });
   }
