@@ -13,7 +13,8 @@ const TRANSIT_SHAPES_LAYER = 'transit-shapes-line';
 const TRANSIT_SHAPE_FILES = [
   {
     operator: 'FGC',
-    shapesPath: '/shapes/fgc_shapes.json'
+    shapesPath: '/shapes/fgc_shapes.json',
+    routeCatalogPath: '/gtfs_tmob/routes.txt'
   },
   {
     operator: 'TMB',
@@ -31,6 +32,9 @@ const TRANSIT_SHAPE_FILES = [
   }
 ];
 const API_BASE_URL = window.location.origin;
+function normRouteId(value) {
+  return String(value || '').trim().toUpperCase().replace(/^FGC_/, '');
+}
 const VEHICLE_LAYERS = ['vehicle-points'];
 const map = new maplibregl.Map({
   container: 'map',
@@ -288,7 +292,7 @@ function parseTmbRouteCatalog(csv) {
     throw new Error('El catàleg de rutes TMB no conté route_id, route_short_name i route_color.');
   }
   return rows.map(fields => ({
-    routeId: String(fields[routeIdIndex] || '').trim().toUpperCase(),
+    routeId: normRouteId(fields[routeIdIndex]),
     routeName: String(fields[routeNameIndex] || '').trim(),
     routeColor: String(fields[routeColorIndex] || '').trim().replace(/^#/, '')
   })).filter(route => route.routeId);
@@ -369,7 +373,7 @@ async function loadTransitShapes() {
         const routeLabels = new Map();
 
         operatorVehicles.forEach(vehicle => {
-          const routeId = String(vehicle.route_id || '').trim().toUpperCase();
+          const routeId = normRouteId(vehicle.route_id);
           const color = String(vehicle.route_color || '').replace(/^#/, '');
 
           if (routeId && /^[0-9a-f]{6}$/i.test(color)) {
@@ -414,7 +418,7 @@ async function loadTransitShapes() {
             const properties = feature.properties || {};
             const routeId = routeIdFromShape(config.operator, properties);
             const shapeColor = String(properties.route_color || '').replace(/^#/, '');
-            const routeKey = routeId.toUpperCase();
+            const routeKey = normRouteId(routeId);
 
             const routeColor = routeColors.get(routeKey)
               || (/^[0-9a-f]{6}$/i.test(shapeColor)
