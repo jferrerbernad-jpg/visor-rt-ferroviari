@@ -155,7 +155,17 @@ class RequestHandler(SimpleHTTPRequestHandler):
 		super().end_headers()
 
 	def do_GET(self):
-		if urlsplit(self.path).path == "/api/vehicles":
+		path = urlsplit(self.path).path
+
+		# Redirigir la URL principal al visor
+		if path in ("/", "/html"):
+			self.send_response(302)
+			self.send_header("Location", "/html/")
+			self.end_headers()
+			return
+
+		# API de vehículos
+		if path == "/api/vehicles":
 			with vehicles_lock:
 				vehicles = [
 					normalize_vehicle(vehicle, name)
@@ -173,7 +183,16 @@ class RequestHandler(SimpleHTTPRequestHandler):
 			self.wfile.write(body)
 			return
 
-		super().do_GET()
+		# Archivos del visor
+		if path.startswith(("/html/", "/css/", "/js/", "/icons/")):
+			super().do_GET()
+			return
+
+		self.send_error(404)
+
+	def list_directory(self, path):
+		self.send_error(404)
+		return None
 
 
 if __name__ == "__main__":
